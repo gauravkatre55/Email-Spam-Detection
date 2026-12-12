@@ -60,7 +60,7 @@ SpamGuard AI is a machine learning web application that helps identify unwanted 
 ```text
 Email-Spam-Detection/
 │
-├── assets/
+├── screenshot/
 │   └── dashboard.png
 │
 ├── dataset/
@@ -71,7 +71,6 @@ Email-Spam-Detection/
 ├── spam_model.pkl
 ├── tfidf_vectorizer.pkl
 ├── requirements.txt
-├── .gitignore
 └── README.md
 ```
 
